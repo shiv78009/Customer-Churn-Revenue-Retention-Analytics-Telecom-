@@ -1,0 +1,5 @@
+tenure_group_id,tenure_group,min_months,max_months
+1,0-12 months,0,12
+2,13-24 months,13,24
+3,25-48 months,25,48
+4,49-72 months,49,72

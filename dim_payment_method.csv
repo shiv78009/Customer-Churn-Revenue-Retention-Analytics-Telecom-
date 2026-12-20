@@ -1,0 +1,5 @@
+payment_method_id,payment_method,payment_type
+1,Electronic check,Manual
+2,Mailed check,Manual
+3,Bank transfer (automatic),Automatic
+4,Credit card (automatic),Automatic
